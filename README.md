@@ -2,9 +2,9 @@
 
 ### Real-Time Multiplayer Drawing & Guessing Game
 
-A full-stack multiplayer drawing and guessing game inspired by Skribbl.io, developed as part of the **Web3Task Full Stack Intern – Round 2 Technical Assignment**.
+A full-stack multiplayer drawing and guessing game inspired by Skribbl.io .
 
-The application allows multiple players to join rooms, draw on a shared canvas, guess words in real time, earn points and compete on a live leaderboard.
+This application allows multiple players to join rooms, draw on a shared canvas, guess words in real time, earn points and compete on a live leaderboard.
 
 Built using React.js, Node.js, Express.js, Socket.IO and HTML5 Canvas.
 
